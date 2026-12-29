@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "heapelf"
+version = "0.1.0"
+description = "Prepare Linux x86-64 ELF copies with a chosen initial program break"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+heapelf = "heapelf.cli:main"
+
+[tool.setuptools]
+packages = ["heapelf"]
